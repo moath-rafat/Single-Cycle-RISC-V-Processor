@@ -2,3 +2,4 @@ dump.vcd
 prog.hex
 sim
 tb.v 
+cpu.dot
