@@ -193,6 +193,20 @@ module Decode_Stage(
                     bge_signal = 1;
                 end 
             end        
+            default: regWrite = 0;
+                MemOrReg = 0;
+                AluSrc = 0;
+                beq_signal = 0;
+                bge_signal = 0;
+                bne_signal = 0;
+                rMem = 0;
+                wMem = 0;
+                A_neg = 0;
+                B_neg = 0;
+                op = ADD;
+                beq_signal = 0;
+                bge_signal = 0;
+                bne_signal = 0;
         endcase
     end    
 
